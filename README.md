@@ -93,6 +93,7 @@ An UNOFFICIAL collection of awesome things regarding the Pears ecosystem.
 - [holesail](https://holesail.io/docs/introduction) - Create P2P tunnels instantly that bypass any network, firewall, NAT restrictions and expose your local network to the internet securely, no Dynamic DNS required.
 - [kiwi](https://github.com/nexhero/Kiwi) - The server enables access to its resources outside a local network, allowing users to connect from anywhere in the world.
 - [hyperbeam](https://github.com/holepunchto/hyperbeam) - A 1-1 end-to-end encrypted file transfer tool
+- [hopwire](https://github.com/hopwire-to/cli) - Records the HTTP traffic of a local service in a Hypercore log, lets teammates watch it live over HyperDHT and replay it against their own localhost, and opens Noise-encrypted tunnels between machines. Apache-2.0.
 - [mapeo](https://www.digital-democracy.org/mapeo) - Mapeo is a free digital toolset for documenting, monitoring, and mapping many types of data
 - [peerviewer](https://peerviewer.org/) - P2P remote desktop access
 - [trollbox](https://www.peertopeerhub.com/trollbox) - P2P trollbox that anyone can access
